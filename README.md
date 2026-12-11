@@ -1,5 +1,7 @@
 # Akshara Vachana
 
+> **Deprecated:** Vachana has been merged into **[Leepi](https://leepii.vercel.app/)**, which now covers all of these languages with alphabet, words, flashcards, quizzes and progress tracking. This site redirects there.
+
 A modern web application for learning and practicing Indian scripts and languages.
 
 ![Vachana - Akshara Vachana](https://via.placeholder.com/800x400?text=Akshara+Vachana)
